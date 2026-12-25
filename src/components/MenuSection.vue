@@ -6,7 +6,7 @@ const dishes = [
 ]
 </script>
 <template>
-<section class="wrap section" id="menu"><div class="section-head"><div><div class="section-kicker">SEASONAL FAVORITES</div><h2 class="section-title">本店特色</h2></div><p class="section-sub">从田间到灶头，顺着时令选好食材。<br>每一道，都是当下最好的味道。</p></div>
+<section class="wrap section" id="menu"><div class="section-head"><div><div class="section-kicker">SEASONAL FAVORITES</div><h2 class="section-title">本季招牌</h2></div><p class="section-sub">从田间到灶头，顺着时令选好食材。<br>每一道，都是当下最好的味道。</p></div>
       <div class="dishes">
         <article v-for="dish in dishes" :key="dish.name" class="dish">
           <div class="dish-img" role="img" :aria-label="dish.alt" :style="{ backgroundImage: 'url(' + dish.image + ')' }"></div>
